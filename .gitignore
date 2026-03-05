@@ -1,0 +1,17 @@
+# Node.js dependencies
+node_modules/
+scripts/node_modules/
+
+# npm lock files are excluded so users can generate their own
+package-lock.json
+scripts/package-lock.json
+
+# Generated output files
+infographic-data.json
+
+# macOS metadata
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
